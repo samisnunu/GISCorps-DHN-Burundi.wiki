@@ -1,6 +1,7 @@
 # Welcome to the GISCorps-DHN-Burundi wiki!
 
-To run the scripts:
+**To run the scripts:**
+
 1- Prepare the csv file that contains the data needed to import into OSM server.
 
 2- Run the script 'csv2osm.py', the output is a .osm file.
